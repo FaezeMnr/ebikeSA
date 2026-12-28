@@ -1,5 +1,3 @@
-"""Map NEISS disposition codes to harmonized 3-level hospital severity."""
-
 from __future__ import annotations
 
 import pandas as pd
