@@ -1,5 +1,0 @@
-unified_variables,additional_restrictions_vs_model3,log_likelihood,LR_statistic_vs_model3,LR_p_vs_model3,AIC,BIC,converged,eligible_at_5pct,selected
-environment_related,0,-878.3857166487259,0.0,1.0,1798.7714332974517,1909.7670708164303,True,False,False
-"dummy_wet,environment_related",1,-878.3899449680246,0.008456638597408528,0.9267298332242273,1796.7798899360491,1902.490020906505,True,True,False
-"dummy_age_18_24,environment_related",1,-878.4092777638531,0.04712223025444473,0.8281486855854435,1796.8185555277062,1902.528686498162,True,True,False
-"dummy_age_18_24,dummy_wet,environment_related",2,-878.4165155848783,0.0615978723049011,0.9696705191625021,1794.8330311697566,1895.2576555916896,True,True,True

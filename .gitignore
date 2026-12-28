@@ -39,6 +39,7 @@ biogeme.toml
 *.log
 *~[0-9][0-9].html
 /Results/
+/final_models/
 /tmp/
 
 # Editor and operating-system files
