@@ -1,8 +1,5 @@
 # Private and derived data (keep only the documentation file)
 /Data/
-!/Data/
-/Data/**
-!/Data/README.md
 /raw_data/**
 /private_data/**
 
