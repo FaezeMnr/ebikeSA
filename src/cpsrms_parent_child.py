@@ -1,10 +1,3 @@
-"""
-Parent-child deduplication for CPSRMS.
-
-Before dropping linked duplicate reports, copy missing fields from the report
-being removed into the report being kept (see Data/CPSRMS_parent_child_decisions.csv).
-"""
-
 from __future__ import annotations
 
 from pathlib import Path
