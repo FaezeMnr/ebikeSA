@@ -1,18 +1,3 @@
-"""
-Stack NEISS and CPSRMS **modeling** datasets for joint Biogeme analysis.
-
-Source files (read-only; not modified):
-  Data/CPSRMS_modeling.csv
-  Data/NEISS_modeling.csv
-
-Supplementary fields are joined from the filtered build outputs:
-  loc (NEISS) -> incident_locale and location dummies
-  ir_localename (CPSRMS) -> incident_locale and location dummies
-
-Output:
-  Data/combined_modeling.csv
-"""
-
 from __future__ import annotations
 
 from pathlib import Path
