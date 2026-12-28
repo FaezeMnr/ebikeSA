@@ -1,10 +1,3 @@
-"""
-Row-by-row audit of CPSRMS narrative factor classifications.
-
-Reads the filtered CPSRMS CSV, re-runs classify_narrative on each row, and
-writes a review file with one row per incident.
-"""
-
 from __future__ import annotations
 
 from pathlib import Path
