@@ -1,9 +1,3 @@
-"""
-Derive rider age and age groups for CPSRMS rows.
-
-Uses pv_ageyears when available, then iv_allvictims, then ir_incidentnarrative.
-"""
-
 from __future__ import annotations
 
 import re
