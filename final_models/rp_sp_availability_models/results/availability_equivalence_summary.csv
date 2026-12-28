@@ -1,3 +1,0 @@
-model,N,current_Elem_log_likelihood,availability_log_likelihood,absolute_log_likelihood_difference,maximum_absolute_coefficient_difference,tolerance,equivalent_within_tolerance
-Model 3,1459,-878.3857167423891,-878.3857166489721,9.34170429900405e-08,0.00021909584130708204,0.001,True
-Model 4,1459,-878.4165155923114,-878.4165155846249,7.686480785196181e-09,9.163121594046864e-06,0.001,True

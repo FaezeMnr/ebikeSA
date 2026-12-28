@@ -1,7 +1,0 @@
-LITERAL RP/SP-STYLE AVAILABILITY IMPLEMENTATION
-
-NEISS alternatives 1-3 are unavailable for CPSRMS rows; CPSRMS alternatives 4-6 are unavailable for NEISS rows. Existing model files were not changed.
-
-  model    N  current_Elem_log_likelihood  availability_log_likelihood  absolute_log_likelihood_difference  maximum_absolute_coefficient_difference  tolerance  equivalent_within_tolerance
-Model 3 1459                  -878.385717                  -878.385717                        9.341704e-08                                 0.000219      0.001                         True
-Model 4 1459                  -878.416516                  -878.416516                        7.686481e-09                                 0.000009      0.001                         True

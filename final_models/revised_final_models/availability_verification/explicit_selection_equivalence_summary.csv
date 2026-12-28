@@ -1,3 +1,0 @@
-model,N,gated_log_likelihood,explicit_log_likelihood,absolute_log_likelihood_difference,maximum_absolute_coefficient_difference,coefficient_tolerance,estimates_identical_within_tolerance
-Model 3,1459,-878.3857166489721,-878.3857166489721,0.0,0.0,1e-05,True
-Model 4,1459,-878.4165155846249,-878.4165155846249,0.0,0.0,1e-05,True

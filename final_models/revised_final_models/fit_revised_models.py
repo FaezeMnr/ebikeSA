@@ -1,15 +1,10 @@
 #!/usr/bin/env python3
-"""Fit the requested revision of the four final e-bike severity models.
-
-The previous final-model folder is imported read-only. All new results are
-written below ``revised_final_models/results``.
-"""
+"""Fit the revised specifications, including manuscript Models 1, 2, and 4."""
 
 from __future__ import annotations
 
 import itertools
 import json
-import sys
 from pathlib import Path
 
 import numpy as np
@@ -17,16 +12,11 @@ import pandas as pd
 from biogeme import models
 from biogeme.expressions import Beta, Elem, Variable, exp, log
 
+import ordered_logit as base
 
-HERE = Path(__file__).resolve().parent
-FINAL_MODELS = HERE.parent
-BASE_DIR = FINAL_MODELS / "significance_focused_models"
-sys.path.insert(0, str(BASE_DIR))
-import fit_models as base  # noqa: E402
-
-
-DATA = FINAL_MODELS.parent / "Data" / "combined_modeling_ebike_only.csv"
-RESULTS = HERE / "results"
+ROOT = Path(__file__).resolve().parents[2]
+DATA = ROOT / "Data" / "combined_modeling_ebike_only.csv"
+RESULTS = ROOT / "Results" / "revised_models"
 
 # Independent models retain their prior non-conflicting terms. Requested
 # additions/removals and source restrictions are applied explicitly.
@@ -411,8 +401,7 @@ def main() -> None:
     comparison.to_csv(RESULTS / "model_comparison.csv", index=False)
 
     specification = {
-        "data": str(DATA.resolve()),
-        "previous_results_preserved": str(BASE_DIR / "results"),
+        "data": str(DATA.relative_to(ROOT)),
         "joint_likelihood_selection": (
             "Biogeme Elem({0: loglike_NEISS, 1: loglike_CPSRMS}, IS_CPSRMS)"
         ),
@@ -447,7 +436,6 @@ def main() -> None:
 
     summary = [
         "REVISED FINAL ORDERED-LOGIT MODELS",
-        "Previous significance_focused_models/results files were not changed.",
         "Joint likelihood uses explicit Biogeme Elem source selection; all three severity categories are available in both sources.",
         "",
         f"Model 1 NEISS predictors: {', '.join(NEISS_INDEPENDENT)}",

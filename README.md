@@ -1,106 +1,53 @@
-# Bicycle and E-bike Injury-Severity Modeling
+# Bicycle and e-bike injury severity
 
-This repository documents the project from source-data preparation through the final manuscript table. It compares three-level injury severity in the National Electronic Injury Surveillance System (NEISS) and the Consumer Product Safety Risk Management System (CPSRMS), using source-specific ordered-logit models and joint scaled ordered-logit models.
+This study uses three-level injury outcomes from the National Electronic Injury Surveillance System (NEISS) and the Consumer Product Safety Risk Management System (CPSRMS). The manuscript compares separate ordered logits and two joint ordered logits with source-specific thresholds and an estimated CPSRMS scale. The estimation sample includes 1,181 NEISS and 278 CPSRMS observations.
 
-The repository contains the complete analysis code, the model-development trail, the final compact results, and the manuscript-ready table. Individual-level source and modeling data are deliberately excluded by `.gitignore`.
+## Manuscript results
 
-## Analysis at a glance
+| Manuscript model | Specification | Estimates |
+| --- | --- | --- |
+| 1 | CPSRMS only | [Parameters](final_models/manuscript_tables/estimates/model_1_cpsrms_parameters.csv) |
+| 2 | NEISS only | [Parameters](final_models/manuscript_tables/estimates/model_2_neiss_parameters.csv) |
+| 3 | Joint, with shared coefficients for ages under 18 and 18–24 | [Parameters](final_models/manuscript_tables/estimates/model_3_joint_parameters.csv) |
+| 4 | Joint, with shared environment, wet-road, and age 18–24 coefficients | [Parameters](final_models/manuscript_tables/estimates/model_4_joint_parameters.csv) |
 
-```mermaid
-flowchart LR
-    A[Original workbook<br/>NEISS + CPSRMS] --> B[Filter bicycle/e-bike records]
-    B --> C[Harmonize severity and predictors]
-    C --> D[Add narrative, location, weather,<br/>age, gender, and time features]
-    D --> E[Create source-specific<br/>modeling files]
-    E --> F[Pool and curate<br/>final modeling sample]
-    F --> G[Explore and select specifications]
-    G --> H[Estimate four final<br/>ordered-logit models]
-    H --> I[Validate source availability<br/>and scale identification]
-    I --> J[Export publication and<br/>manuscript tables]
-```
+The [LaTeX comparison table](final_models/manuscript_tables/four_model_comparison_table.tex) follows the manuscript’s model numbering. The [revised model comparison](final_models/revised_final_models/results/model_comparison.csv) lists NEISS first and uses an environment-only shared coefficient in its Model 3. The age-anchor model provides the manuscript’s Model 3.
 
-The final estimation sample has 1,181 NEISS observations and 278 CPSRMS observations (1,459 combined complete cases). The four reported models are:
+## Workflow
 
-1. NEISS-only ordered logit.
-2. CPSRMS-only ordered logit.
-3. Joint source-restricted ordered logit with a relative CPSRMS scale and `environment_related` unified across sources.
-4. Joint partially unified ordered logit, additionally unifying wet-road and age 18–24 effects.
+1. Filter NEISS and CPSRMS records from 2017 onward for bicycle and e-bike incidents. Exclude stand-alone mopeds and scooters and reconcile duplicate CPSRMS reports.
+2. Harmonize injury severity and construct demographics, location, weather, temporal, and narrative-derived predictors. Export source-specific tables and pool them in `Data/combined_modeling.csv`.
+3. Use the curated modeling file for estimation. The study team reviewed records and corrected the source-specific gender coding. [Data instructions](Data/README.md)
+4. Compare structured and narrative predictors, screen sparse or unstable terms, and test scale anchors and coefficient restrictions. The archived model-search stage was exploratory.
+5. Fit the manuscript specifications and compare coefficients and fit statistics. The joint models use separate source utilities and normalize the NEISS scale to one.
 
-Model 4 estimates a CPSRMS relative scale of 3.548. Its robust Wald test against a scale of one has p = 0.032. See [`model_comparison.csv`](final_models/revised_final_models/results/model_comparison.csv) and [`SUMMARY.txt`](final_models/revised_final_models/results/SUMMARY.txt) for the compact final results.
+## Run the code
 
-## Repository contents
-
-- Root-level Python files reproduce filtering, enrichment, harmonization, exploratory modeling, and sensitivity analyses.
-- `final_models/significance_focused_models/` records the specification-search stage and its safeguards.
-- `final_models/revised_final_models/` contains the four final model definitions, equality tests, scale tests, and publication outputs.
-- `final_models/rp_sp_availability_models/` verifies the joint likelihood using literal source-specific alternative availability.
-- `final_models/advisor_code/` gives a self-contained and a step-by-step explanation of the joint model.
-- `final_models/manuscript_tables/` contains the manuscript-ready LaTeX comparison table.
-- `docs/` explains the workflow, project history, and file organization.
-- `Data/` contains instructions only. All actual data placed there remain ignored by Git.
-
-## Reproducing the analysis
-
-Python 3.11 or 3.12 is recommended.
+Set up a Python 3.12 environment from the repository root.
 
 ```bash
-python3 -m venv .venv
+python3.12 -m venv .venv
 source .venv/bin/activate
-python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-Place the required source or curated modeling files in `Data/` as described in [`Data/README.md`](Data/README.md). For the complete raw-to-model workflow, run from the repository root:
+To rebuild the pooled modeling table from the private workbook, use the following commands. The source builds may use geocoding and historical-weather services. [Data instructions](Data/README.md)
 
 ```bash
-python build_cpsrms_from_original.py
-python build_neiss_from_original.py
-python export_modeling_cpsrms.py --source both
-python prepare_combined_data.py
+python src/build_cpsrms_from_original.py
+python src/build_neiss_from_original.py
+python src/export_modeling_cpsrms.py --source both
+python src/prepare_combined_data.py
 ```
 
-The enrichment stage can call external geocoding and historical-weather services; cached responses are kept in `Data/` and are also ignored.
-
-The final model workflow starts from the curated file `Data/combined_modeling_ebike_only.csv`:
+With the curated `Data/combined_modeling_ebike_only.csv` in place, run these two scripts. They write new estimates to the ignored `Results/` directory.
 
 ```bash
-python final_models/significance_focused_models/fit_models.py
 python final_models/revised_final_models/fit_revised_models.py
-python final_models/revised_final_models/verify_explicit_selection.py
-python final_models/rp_sp_availability_models/fit_availability_joint_models.py
-python final_models/revised_final_models/make_publication_table.py
-python final_models/revised_final_models/make_combined_excel.py
+python final_models/manuscript_tables/fit_age_anchor_models.py
 ```
 
-Some model searches are computationally expensive. The committed compact result tables let readers inspect the final findings without rerunning every exploratory fit. Full execution order and optional analyses are in [`docs/WORKFLOW.md`](docs/WORKFLOW.md).
+Use the CPSRMS, NEISS, and partially unified joint results from the first script for manuscript Models 1, 2, and 4. Use the two-age-anchor result from the second script for manuscript Model 3. The LaTeX file is the manuscript table as prepared by the study team.
 
-## Data and privacy
-
-No row-level data are included. The `.gitignore` excludes `Data/`, lowercase data directories, common statistical-data formats, caches, serialized model objects, optimizer restart files, and local environment files. Before pushing to GitHub, verify with:
-
-```bash
-git status --short
-git check-ignore -v Data/combined_modeling_ebike_only.csv
-```
-
-## Uploading to GitHub
-
-This folder is already initialized as a local Git repository on the `main` branch. After creating an empty repository on GitHub, run:
-
-```bash
-git add .
-git commit -m "Initial public research repository"
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
-```
-
-Do not use GitHub's “Add a README” option when creating the remote repository, because this folder already contains one.
-
-## Interpretation cautions
-
-- The NEISS and CPSRMS severity measures originate from different reporting systems; source-specific thresholds are therefore estimated.
-- The joint model normalizes the NEISS scale to one and estimates the CPSRMS relative scale.
-- Predictor selection and inference use the same data, so post-selection p-values are exploratory.
-- Weather and location variables depend on proxy locations and external services.
-- The literal availability implementation reproduces the selected-likelihood formulation within the stated numerical tolerance; see [`availability_equivalence_summary.csv`](final_models/rp_sp_availability_models/results/availability_equivalence_summary.csv).
+Git tracks the instructions in `Data/README.md`. The workbook, curated records, and data caches belong in the ignored `Data/` directory.
 

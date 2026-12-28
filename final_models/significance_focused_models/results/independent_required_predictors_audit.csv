@@ -1,2 +1,0 @@
-source,candidate,selected_before,n_predictors,n_significant_5pct,target_significant_5pct,n_significant_10pct,target_significant_10pct,candidate_robust_p,max_robust_p,AIC,BIC,accepted
-CPSRMS,dummy_age_above59,"equipment_related,human_related,recreation_sport_dummy,dummy_age_under18,environment_related,dummy_season_spring,dummy_weekend,dummy_age_18_24",9,6,6,6,6,0.41113396453457174,0.41113396453457174,251.17228668201682,290.5077268166263,True

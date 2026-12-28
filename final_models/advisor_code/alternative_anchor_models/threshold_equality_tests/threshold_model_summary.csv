@@ -1,5 +1,0 @@
-model,share_threshold_1,share_threshold_gap,number_parameters,log_likelihood,AIC,BIC,converged
-Thresholds_unrestricted,False,False,21,-878.2805329869367,1798.5610659738734,1909.556703492852,True
-Threshold_1_shared,True,False,20,-888.6628559007919,1817.3257118015838,1923.0358427720396,True
-Threshold_gap_shared,False,True,20,-879.1458447008788,1798.2916894017576,1904.0018203722134,True
-Both_thresholds_shared,True,True,19,-888.8003617422482,1815.6007234844965,1916.0253479064295,True
