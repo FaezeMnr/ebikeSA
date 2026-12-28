@@ -1,5 +1,3 @@
-"""CPSRMS severity: 7-level police coding collapsed to 3 ordered bins (Scheme A)."""
-
 from __future__ import annotations
 
 import pandas as pd
