@@ -1,7 +1,3 @@
-"""
-Derive season and weekday/weekend from CPSRMS incident dates.
-"""
-
 from __future__ import annotations
 
 import pandas as pd
