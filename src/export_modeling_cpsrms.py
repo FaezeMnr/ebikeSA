@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Export slim CPSRMS and NEISS CSVs for severity modeling."""
 
 from __future__ import annotations
 
