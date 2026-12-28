@@ -1,5 +1,3 @@
-"""Dummy-variable encoding for severity modeling (reference categories documented below)."""
-
 from __future__ import annotations
 
 import pandas as pd
