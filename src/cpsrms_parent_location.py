@@ -1,10 +1,3 @@
-"""
-Fill missing fields from a linked parent CPSRMS report.
-
-Uses ir_parentincidentreportid -> parent ir_incidentreportid from the full
-original extract so parents outside the filtered subset are still available.
-"""
-
 from __future__ import annotations
 
 import pandas as pd
