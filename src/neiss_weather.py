@@ -1,5 +1,3 @@
-"""Weather enrichment for NEISS using hospital-proxy coordinates."""
-
 from __future__ import annotations
 
 import time
