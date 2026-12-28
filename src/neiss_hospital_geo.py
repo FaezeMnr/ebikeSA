@@ -1,14 +1,3 @@
-"""
-Hospital-location proxy for NEISS rows.
-
-NEISS public case files do not include incident street addresses. We approximate
-treatment-hospital location using:
-  1. Area codes embedded in many NEISS hospital IDs
-  2. PSU-letter siblings (first two hid characters) when one hospital in that PSU
-     is already geocoded
-  3. Three-character hid prefix siblings when unambiguous
-"""
-
 from __future__ import annotations
 
 import time
