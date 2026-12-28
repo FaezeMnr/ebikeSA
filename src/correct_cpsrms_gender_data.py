@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""Rebuild modeling gender fields with source-specific numeric coding.
-
-Only gender-related fields are changed in the existing filtered CPSRMS file and
-the e-bike-only combined file.  All other e-bike-only rows and values are
-preserved.  The caller is responsible for backing up existing outputs first.
-"""
-
 from __future__ import annotations
 
 from pathlib import Path
