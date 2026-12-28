@@ -1,0 +1,2 @@
+step,unified_variables,released_variable,log_likelihood,equality_restrictions,global_LR_p_vs_source_specific_joint,accepted
+0,"dummy_age_18_24,dummy_age_under18,environment_related",,-726.0930077393945,2,0.34476282723161095,True

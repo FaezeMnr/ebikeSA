@@ -1,0 +1,4 @@
+null_hypothesis,unrestricted_model,restricted_model,unrestricted_log_likelihood,restricted_log_likelihood,LR_statistic,degrees_of_freedom,p_value,decision_at_5pct
+Threshold 1 is equal across NEISS and CPSRMS,Thresholds_unrestricted,Threshold_1_shared,-878.2805329869367,-888.6628559007919,20.76464582771041,1,5.193288115467975e-06,Reject equality
+Threshold gap is equal across NEISS and CPSRMS,Thresholds_unrestricted,Threshold_gap_shared,-878.2805329869367,-879.1458447008788,1.7306234278842112,1,0.18833129963638,Do not reject equality
+Both ordered thresholds are equal across NEISS and CPSRMS,Thresholds_unrestricted,Both_thresholds_shared,-878.2805329869367,-888.8003617422482,21.0396575106231,2,2.6995813614092567e-05,Reject equality

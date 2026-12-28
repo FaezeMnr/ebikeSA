@@ -1,0 +1,5 @@
+model,N,distinct_variables,predictor_parameters,significant_predictor_parameters_5pct,percent_predictor_parameters_significant,significant_predictor_parameters_10pct,morikawa_scale_k,morikawa_scale_wald_p,log_likelihood,AIC,BIC,converged
+Model 1 — NEISS revised,1181,8,8,3,37.5,3,,,-751.8535259310033,1523.7070518620067,1574.4482200239802,True
+Model 2 — CPSRMS revised,278,10,10,6,60.0,6,,,-126.390757666442,276.781515332884,320.31296869717164,True
+Model 3 — Joint source-restricted revised,1459,13,16,3,18.75,3,3.807874009426106,0.07689723912875146,-878.3857166487259,1798.7714332974517,1909.7670708164303,True
+Model 4 — Joint partially unified revised,1459,13,14,4,28.571428571428573,4,3.5484036118386624,0.03193161880903905,-878.4165155848783,1794.8330311697566,1895.2576555916896,True

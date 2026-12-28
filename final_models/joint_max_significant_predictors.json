@@ -1,0 +1,88 @@
+{
+  "predictors": [
+    "street_highway_dummy",
+    "dummy_wet",
+    "dummy_age_under18",
+    "dummy_female",
+    "equipment_related",
+    "environment_related",
+    "dummy_age_above59",
+    "human_related"
+  ],
+  "unify_cols": [
+    "human_related"
+  ],
+  "history": [
+    {
+      "step": 0,
+      "added": "",
+      "predictors": "street_highway_dummy,dummy_wet,dummy_age_under18,dummy_female",
+      "unify": "",
+      "ll": -932.0827777623548,
+      "aic": 1890.1655555247096,
+      "n_sig": 3,
+      "n_tot": 8,
+      "score": 1.0
+    },
+    {
+      "step": 1,
+      "added": "equipment_related",
+      "predictors": "street_highway_dummy,dummy_wet,dummy_age_under18,dummy_female,equipment_related",
+      "unify": "",
+      "ll": -887.7945981288499,
+      "aic": 1805.5891962576998,
+      "lrt_p_add": 0.0,
+      "n_sig": 3,
+      "n_tot": 10,
+      "score": 0.5
+    },
+    {
+      "step": 2,
+      "added": "environment_related",
+      "predictors": "street_highway_dummy,dummy_wet,dummy_age_under18,dummy_female,equipment_related,environment_related",
+      "unify": "",
+      "ll": -884.1812527712805,
+      "aic": 1802.362505542561,
+      "lrt_p_add": 0.02696149997126318,
+      "n_sig": 5,
+      "n_tot": 12,
+      "score": 2.0
+    },
+    {
+      "step": 3,
+      "added": "dummy_age_above59",
+      "predictors": "street_highway_dummy,dummy_wet,dummy_age_under18,dummy_female,equipment_related,environment_related,dummy_age_above59",
+      "unify": "",
+      "ll": -881.1495226379491,
+      "aic": 1800.2990452758982,
+      "lrt_p_add": 0.04823211790151438,
+      "n_sig": 6,
+      "n_tot": 14,
+      "score": 2.5
+    },
+    {
+      "step": 4,
+      "added": "human_related",
+      "predictors": "street_highway_dummy,dummy_wet,dummy_age_under18,dummy_female,equipment_related,environment_related,dummy_age_above59,human_related",
+      "unify": "human_related",
+      "ll": -876.151352254075,
+      "aic": 1792.30270450815,
+      "lrt_p_add": 0.0015685158717436698,
+      "n_sig": 3,
+      "n_tot": 15,
+      "score": -0.75
+    }
+  ],
+  "final": {
+    "n_sig": 3,
+    "n_tot": 15,
+    "score": -0.75
+  },
+  "morikawa": {
+    "log_sigma": 2.433181374261699,
+    "sigma": 11.395076478529008,
+    "p_wald": 0.08327800607080382,
+    "p_lrt": 0.008770873218994168,
+    "on_bound": 0.0
+  }
+}

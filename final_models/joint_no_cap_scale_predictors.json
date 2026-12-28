@@ -1,0 +1,32 @@
+{
+  "predictors": [
+    "human_related"
+  ],
+  "unify_cols": [
+    "human_related"
+  ],
+  "wide_log_k_hi": 8.0,
+  "wide_k_hi": 2980.9579870417283,
+  "final_scale": {
+    "log_k": 6.42809729215786,
+    "k": 618.9950600736619,
+    "lrt_p": 0.0,
+    "wald_p": 6.661338147750939e-16,
+    "on_bound": false
+  },
+  "history": [
+    {
+      "step": 0,
+      "added": "",
+      "predictors": "human_related",
+      "aic": 3905.15816890587,
+      "ll": -1946.579084452935,
+      "log_k": 6.42809729215786,
+      "k": 618.9950600736619,
+      "scale_lrt_p": 0.0,
+      "scale_wald_p": 6.661338147750939e-16,
+      "scale_on_bound": false
+    }
+  ],
+  "excluded": []
+}

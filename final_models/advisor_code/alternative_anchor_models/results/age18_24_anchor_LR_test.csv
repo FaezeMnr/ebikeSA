@@ -1,0 +1,2 @@
+null_hypothesis,unrestricted_model,restricted_model,LR_statistic,degrees_of_freedom,p_value,decision_at_5pct
+Age 18-24 can be shared in addition to age under 18,Joint_anchor_age_under18_only,Joint_anchor_age_under18_and_age18_24,0.07249878847164837,1,0.7877326963210713,Do not reject; sharing age 18-24 is supported

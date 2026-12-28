@@ -1,0 +1,2 @@
+test,unrestricted_model,restricted_model,unrestricted_log_likelihood,restricted_log_likelihood,LR_statistic,df,p_value,decision_at_5pct
+H0: age-under-18 coefficients are equal in NEISS and CPSRMS,Model 3 (age under 18 separate),Environment and age under 18 unified,-878.3857166487259,-878.7557594341257,0.7400855707996925,1,0.38963346811728683,Do not reject equality; retained separately by request

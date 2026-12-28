@@ -1,0 +1,51 @@
+# Private and derived data (keep only the documentation file)
+/Data/
+!/Data/
+/Data/**
+!/Data/README.md
+/raw_data/**
+/private_data/**
+
+# Other statistical/data formats that should never be committed accidentally
+*.dta
+*.sav
+*.sas7bdat
+*.parquet
+*.feather
+*.rds
+*.rdata
+*.RData
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Biogeme and analysis working files
+*.pickle
+*.pkl
+*.iter
+biogeme.toml
+*.log
+*~[0-9][0-9].html
+/Results/
+/tmp/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+

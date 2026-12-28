@@ -1,0 +1,221 @@
+% Requires: \usepackage{booktabs}
+% This single table replaces the separate source-specific and joint-model tables.
+\begin{table*}[t]
+\centering
+\caption{Estimation Results for the Source-Specific and Joint Scaled Ordered Logit Models}
+\label{tab:four_model_comparison}
+
+\scriptsize
+\setlength{\tabcolsep}{2.6pt}
+\renewcommand{\arraystretch}{1.08}
+
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l cc cc cc cc}
+\toprule
+& \multicolumn{2}{c}{\textbf{Model 1}}
+& \multicolumn{2}{c}{\textbf{Model 2}}
+& \multicolumn{2}{c}{\textbf{Model 3}}
+& \multicolumn{2}{c}{\textbf{Model 4}} \\
+& \multicolumn{2}{c}{CPSRMS only}
+& \multicolumn{2}{c}{NEISS only}
+& \multicolumn{2}{c}{\shortstack{Joint: separate $\beta$\\+ relative scale}}
+& \multicolumn{2}{c}{\shortstack{Joint: source allocated/\\partially unified + relative scale}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+\textbf{Model information}
+& \textbf{Coeff.} & \textbf{t-stat}
+& \textbf{Coeff.} & \textbf{t-stat}
+& \textbf{Coeff.} & \textbf{t-stat}
+& \textbf{Coeff.} & \textbf{t-stat} \\
+\midrule
+
+Age 18--24
+& -0.715 & -1.06
+& -0.282 & -1.23
+& \shortstack{C: -0.314\\N: -0.314}
+& \shortstack{C: -1.58\\N: -1.58}
+& \shortstack{C: -0.247\\N: -0.247}
+& \shortstack{C: -1.41\\N: -1.41} \\
+
+Age above 59
+& 0.227 & 0.52
+& 0.395** & 2.14
+& \shortstack{C: 0.130\\N: 0.392**}
+& \shortstack{C: 0.51\\N: 2.13}
+& \shortstack{N: 0.400**}
+& \shortstack{N: 2.18} \\
+
+Age under 18
+& -1.514*** & -2.97
+& -0.828*** & -3.07
+& \shortstack{C: -0.815***\\N: -0.815***}
+& \shortstack{C: -3.03\\N: -3.03}
+& \shortstack{C: -0.453\\N: -0.823***}
+& \shortstack{C: -1.57\\N: -3.05} \\
+
+Female
+& &
+& -0.403** & -2.05
+& \shortstack{N: -0.404**}
+& \shortstack{N: -2.06}
+& \shortstack{N: -0.402**}
+& \shortstack{N: -2.05} \\
+
+Rural
+& &
+& 0.325 & 0.85
+& \shortstack{N: 0.326}
+& \shortstack{N: 0.85}
+& \shortstack{N: 0.330}
+& \shortstack{N: 0.86} \\
+
+Spring
+& -0.978** & -2.13
+& &
+& \shortstack{C: -0.516}
+& \shortstack{C: -1.49}
+& \shortstack{C: -0.276}
+& \shortstack{C: -1.34} \\
+
+Weekend
+& 0.552 & 1.23
+& &
+& \shortstack{C: 0.294}
+& \shortstack{C: 1.18}
+& \shortstack{C: 0.161}
+& \shortstack{C: 1.03} \\
+
+Wet road
+& -0.347 & -0.85
+& -0.068 & -0.41
+& \shortstack{C: -0.190\\N: -0.068}
+& \shortstack{C: -0.82\\N: -0.41}
+& \shortstack{C: -0.084\\N: -0.084}
+& \shortstack{C: -0.85\\N: -0.85} \\
+
+Environment-related factor
+& -1.984** & -2.38
+& -0.517 & -1.58
+& \shortstack{C: -1.071\\N: -0.516}
+& \shortstack{C: -1.62\\N: -1.58}
+& \shortstack{C: -0.543**\\N: -0.543**}
+& \shortstack{C: -1.96\\N: -1.96} \\
+
+Equipment-related factor
+& -3.014*** & -5.17
+& &
+& \shortstack{C: -1.615**}
+& \shortstack{C: -2.03}
+& \shortstack{C: -0.853}
+& \shortstack{C: -1.59} \\
+
+Human-related factor
+& 2.031** & 2.36
+& &
+& \shortstack{C: 1.083}
+& \shortstack{C: 1.58}
+& \shortstack{C: 0.567}
+& \shortstack{C: 1.38} \\
+
+Street/highway location
+& &
+& -0.247 & -1.30
+& \shortstack{N: -0.245}
+& \shortstack{N: -1.29}
+& \shortstack{N: -0.249}
+& \shortstack{N: -1.31} \\
+
+Recreation/sport location
+& -2.323*** & -3.35
+& &
+& \shortstack{C: -1.237*}
+& \shortstack{C: -1.81}
+& \shortstack{C: -0.652}
+& \shortstack{C: -1.53} \\
+
+\addlinespace[2pt]
+CPSRMS threshold $\tau_1$
+& -2.680*** & -2.65
+& &
+& -2.672*** & -2.64
+& -2.779*** & -2.83 \\
+
+CPSRMS threshold increment $\Delta\tau_2$
+& 2.140*** & 6.76
+& &
+& 2.141*** & 6.77
+& 2.136*** & 6.74 \\
+
+NEISS threshold $\tau_1$
+& &
+& 0.895*** & 4.59
+& 0.893*** & 4.58
+& 0.894*** & 4.64 \\
+
+NEISS threshold increment $\Delta\tau_2$
+& &
+& 1.700*** & 13.90
+& 1.696*** & 13.91
+& 1.696*** & 13.91 \\
+
+\addlinespace[2pt]
+Relative scale $k$ (NEISS $=1$)
+& &
+& &
+& 1.868 & 1.33
+& 3.548** & 2.15 \\
+
+\midrule
+\multicolumn{9}{l}{\textbf{Model fit}} \\
+
+No. of observations
+& \multicolumn{2}{c}{278}
+& \multicolumn{2}{c}{1,181}
+& \multicolumn{2}{c}{1,459}
+& \multicolumn{2}{c}{1,459} \\
+
+Final log likelihood
+& \multicolumn{2}{c}{-126.391}
+& \multicolumn{2}{c}{-751.854}
+& \multicolumn{2}{c}{-878.281}
+& \multicolumn{2}{c}{-878.417} \\
+
+Akaike Information Criterion (AIC)
+& \multicolumn{2}{c}{276.782}
+& \multicolumn{2}{c}{1,523.707}
+& \multicolumn{2}{c}{1,798.561}
+& \multicolumn{2}{c}{1,794.833} \\
+
+Bayesian Information Criterion (BIC)
+& \multicolumn{2}{c}{320.313}
+& \multicolumn{2}{c}{1,574.448}
+& \multicolumn{2}{c}{1,909.557}
+& \multicolumn{2}{c}{1,895.258} \\
+
+\bottomrule
+\end{tabular*}
+
+\vspace{4pt}
+\parbox{\textwidth}{\footnotesize
+\textit{Note:} Robust t-statistics are reported. *** $p<0.01$, ** $p<0.05$,
+* $p<0.10$. C and N denote CPSRMS- and NEISS-specific raw coefficients,
+respectively. Model 1 is the CPSRMS-only model, and Model 2 is the NEISS-only
+model. Models 1 and 2 use the same source-specific estimation samples included
+in Models 3 and 4. Model 3 estimates source-specific coefficients except that the age-under-18
+and age-18--24 coefficients are shared to identify the relative scale. Model 4
+allocates human-, equipment-, recreation/sport-, spring-, and weekend-related
+effects to CPSRMS; street/highway, age-above-59, female, and rural effects to
+NEISS; and shares the environment-related, wet-road, and age-18--24
+coefficients. The age-under-18 effects remain source specific in Model 4; the
+equality restriction is not rejected by the likelihood-ratio test
+($LR=0.740$, $df=1$, $p=0.390$), but separate estimates are retained for the
+source-allocated specification. Street/highway is re-estimated as a NEISS-only
+coefficient within each joint likelihood; it is not fixed at the Model 2 point
+estimate. Shared raw parameters are repeated under both C and N with identical
+values and t-statistics to make the equality restriction explicit. The NEISS
+scale is normalized to one, and $k$ is the estimated
+CPSRMS relative scale. CPSRMS utilities are multiplied by $k$, so the effective
+CPSRMS slope is $k\beta$; effective slopes are not reported in the coefficient
+columns. The reported scale is $k=\exp[\log(k)]$, and its t-statistic tests
+$H_0:\log(k)=0$, equivalently $H_0:k=1$. Source-specific thresholds are
+estimated in both joint models.
+}
+\end{table*}

@@ -1,0 +1,2 @@
+variable,NEISS_beta,NEISS_robust_p,CPSRMS_beta,CPSRMS_robust_p,same_sign,min_abs_z,eligible_for_equality_test
+dummy_age_under18,-0.9131068583424744,0.0016789924988680482,-1.2719341784933762,0.012336956879321015,True,2.5023566673327395,True

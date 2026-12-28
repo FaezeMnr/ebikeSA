@@ -1,0 +1,2 @@
+Data1_observations,Data2_observations,estimated_log_scale,estimated_Data2_scale,difference_from_1,scale_95pct_CI_low,scale_95pct_CI_high,p_value_scale_equals_1,log_likelihood,converged
+1181,1181,-3.4713103140164396e-05,0.9999652874993527,-3.471250064734921e-05,0.41949020234042655,2.38368040689588,0.9999375072623367,-1503.7070518931696,True

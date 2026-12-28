@@ -1,0 +1,42 @@
+{
+  "structured": {
+    "NEISS": [
+      "dummy_age_under18",
+      "street_highway_dummy",
+      "dummy_race_black",
+      "dummy_female",
+      "dummy_age_18_24",
+      "dummy_wet"
+    ],
+    "CPSRMS": [
+      "dummy_age_above59",
+      "dummy_female",
+      "recreation_sport_dummy",
+      "dummy_rural",
+      "dummy_wet",
+      "dummy_age_under18",
+      "dummy_weekend"
+    ]
+  },
+  "structured_plus_narrative": {
+    "NEISS": [
+      "dummy_age_under18",
+      "street_highway_dummy",
+      "dummy_race_black",
+      "dummy_female",
+      "dummy_age_18_24",
+      "dummy_wet"
+    ],
+    "CPSRMS": [
+      "dummy_age_above59",
+      "dummy_female",
+      "recreation_sport_dummy",
+      "equipment_related",
+      "human_related",
+      "dummy_season_spring",
+      "dummy_wet",
+      "environment_related",
+      "dummy_age_under18"
+    ]
+  }
+}

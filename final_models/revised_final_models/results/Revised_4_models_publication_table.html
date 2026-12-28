@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Revised final ordered-logit models</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; padding: 26px 34px; color: #111; font-family: "Times New Roman", Times, serif; }
+.title { margin: 0 0 9px; font-size: 17px; font-weight: bold; }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; border-top: 1.6px solid #000; border-bottom: 1.6px solid #000; font-size: 13px; }
+col.variable { width: 29%; } col.number { width: 8.875%; }
+thead { border-bottom: 1.3px solid #000; }
+thead th { text-align: center; vertical-align: bottom; padding: 3px 2px; }
+thead tr:first-child th { padding-top: 7px; font-size: 14px; }
+thead tr:nth-child(2) th { font-weight: normal; }
+thead .variable { text-align: left; padding-left: 8px; font-size: 13px !important; font-weight: normal; }
+tbody th, tbody td { padding: 4px; vertical-align: middle; }
+tbody th { text-align: left; padding-left: 8px; font-weight: normal; }
+tbody td { text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums; }
+td div { min-height: 16px; line-height: 1.2; } td div span { display: inline-block; min-width: 13px; text-align: right; }
+.notes { margin: 7px 0 0; font-size: 10px; line-height: 1.35; }
+@media print {
+  @page { size: A4 landscape; margin: 8mm 9mm; }
+  body { padding: 0; } .title { font-size: 12px; margin-bottom: 5px; }
+  table { font-size: 8.2px; } thead tr:first-child th { font-size: 9px; padding-top: 4px; }
+  thead .variable { font-size: 8.2px !important; } thead th { padding: 2px; }
+  tbody th, tbody td { padding: 2.2px 2px; } td div { min-height: 10px; line-height: 1.15; }
+  .notes { font-size: 6.7px; margin-top: 4px; }
+}
+</style></head><body>
+<p class="title">Table. Estimation results for the revised final ordered-logit models</p>
+<table><colgroup><col class="variable"><col class="number"><col class="number"><col class="number"><col class="number"><col class="number"><col class="number"><col class="number"><col class="number"></colgroup>
+<thead>
+<tr><th class="variable" rowspan="3">Model information</th><th colspan="2">Model 1</th><th colspan="2">Model 2</th><th colspan="2">Model 3</th><th colspan="2">Model 4</th></tr>
+<tr><th colspan="2">NEISS only</th><th colspan="2">CPSRMS only</th><th colspan="2">Joint (environment unified + scale)</th><th colspan="2">Joint (partial unification + scale)</th></tr>
+<tr><th>Coeff.</th><th>Robust t-stat</th><th>Coeff.</th><th>Robust t-stat</th><th>Coeff.</th><th>Robust t-stat</th><th>Coeff.</th><th>Robust t-stat</th></tr>
+</thead><tbody><tr><th>Human related</th><td></td><td></td><td>2.031**</td><td>2.36</td><td><div><span>C:</span> 0.526</div></td><td><div><span>C:</span> 1.16</div></td><td><div><span>C:</span> 0.567</div></td><td><div><span>C:</span> 1.38</div></td></tr><tr><th>Environment related</th><td>-0.531</td><td>-1.49</td><td>-1.984**</td><td>-2.38</td><td>-0.517</td><td>-1.59</td><td>-0.543**</td><td>-1.96</td></tr><tr><th>Street/highway</th><td>-0.221</td><td>-1.02</td><td></td><td></td><td><div><span>N:</span> -0.247</div></td><td><div><span>N:</span> -1.30</div></td><td><div><span>N:</span> -0.249</div></td><td><div><span>N:</span> -1.31</div></td></tr><tr><th>Wet condition</th><td>-0.001</td><td>-0.00</td><td>-0.347</td><td>-0.85</td><td><div><span>N:</span> -0.068</div><div><span>C:</span> -0.087</div></td><td><div><span>N:</span> -0.41</div><div><span>C:</span> -0.71</div></td><td>-0.084</td><td>-0.85</td></tr><tr><th>Age under 18</th><td>-0.878***</td><td>-2.88</td><td>-1.514***</td><td>-2.97</td><td><div><span>N:</span> -0.828***</div><div><span>C:</span> -0.422</div></td><td><div><span>N:</span> -3.07</div><div><span>C:</span> -1.25</div></td><td><div><span>N:</span> -0.823***</div><div><span>C:</span> -0.453</div></td><td><div><span>N:</span> -3.05</div><div><span>C:</span> -1.57</div></td></tr><tr><th>Age 18–24</th><td>-0.441*</td><td>-1.65</td><td>-0.715</td><td>-1.06</td><td><div><span>N:</span> -0.282</div><div><span>C:</span> -0.211</div></td><td><div><span>N:</span> -1.23</div><div><span>C:</span> -0.89</div></td><td>-0.247</td><td>-1.41</td></tr><tr><th>Age above 59</th><td>0.282</td><td>1.41</td><td>0.227</td><td>0.52</td><td><div><span>N:</span> 0.395**</div></td><td><div><span>N:</span> 2.14</div></td><td><div><span>N:</span> 0.400**</div></td><td><div><span>N:</span> 2.18</div></td></tr><tr><th>Female</th><td>-0.516**</td><td>-2.44</td><td></td><td></td><td><div><span>N:</span> -0.403**</div></td><td><div><span>N:</span> -2.05</div></td><td><div><span>N:</span> -0.402**</div></td><td><div><span>N:</span> -2.05</div></td></tr><tr><th>Equipment related</th><td></td><td></td><td>-3.014***</td><td>-5.17</td><td><div><span>C:</span> -0.795</div></td><td><div><span>C:</span> -1.27</div></td><td><div><span>C:</span> -0.853</div></td><td><div><span>C:</span> -1.59</div></td></tr><tr><th>Recreation/sport</th><td></td><td></td><td>-2.323***</td><td>-3.35</td><td><div><span>C:</span> -0.605</div></td><td><div><span>C:</span> -1.23</div></td><td><div><span>C:</span> -0.652</div></td><td><div><span>C:</span> -1.53</div></td></tr><tr><th>Rural</th><td>0.505</td><td>1.27</td><td></td><td></td><td><div><span>N:</span> 0.325</div></td><td><div><span>N:</span> 0.85</div></td><td><div><span>N:</span> 0.330</div></td><td><div><span>N:</span> 0.86</div></td></tr><tr><th>Black race</th><td>-0.439**</td><td>-2.37</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><th>Spring season</th><td></td><td></td><td>-0.978**</td><td>-2.13</td><td><div><span>C:</span> -0.254</div></td><td><div><span>C:</span> -1.13</div></td><td><div><span>C:</span> -0.276</div></td><td><div><span>C:</span> -1.34</div></td></tr><tr><th>Weekend</th><td></td><td></td><td>0.552</td><td>1.23</td><td><div><span>C:</span> 0.150</div></td><td><div><span>C:</span> 0.90</div></td><td><div><span>C:</span> 0.161</div></td><td><div><span>C:</span> 1.03</div></td></tr><tr><th>Threshold 1</th><td>0.838***</td><td>3.76</td><td>-2.680***</td><td>-2.65</td><td><div><span>N:</span> 0.895***</div><div><span>C:</span> -2.787***</div></td><td><div><span>N:</span> 4.59</div><div><span>C:</span> -2.81</div></td><td><div><span>N:</span> 0.894***</div><div><span>C:</span> -2.779***</div></td><td><div><span>N:</span> 4.64</div><div><span>C:</span> -2.83</div></td></tr><tr><th>Threshold difference 2</th><td>1.617***</td><td>12.26</td><td>2.140***</td><td>6.76</td><td><div><span>N:</span> 1.696***</div><div><span>C:</span> 2.139***</div></td><td><div><span>N:</span> 13.91</div><div><span>C:</span> 6.75</div></td><td><div><span>N:</span> 1.696***</div><div><span>C:</span> 2.136***</div></td><td><div><span>N:</span> 13.91</div><div><span>C:</span> 6.74</div></td></tr><tr><th>log(μ<sub>CPSRMS</sub>/μ<sub>NEISS</sub>) scale</th><td></td><td></td><td></td><td></td><td>1.337*</td><td>1.77</td><td>1.266**</td><td>2.15</td></tr></tbody></table>
+<p class="notes"><i>Notes:</i> N = NEISS; C = CPSRMS. Joint coefficients shown once without an N/C prefix are unified. Model 4 unifies environment, wet condition, and age 18–24; age under 18 remains separate (equality LR p=0.390). Black race is excluded from the joint models to preserve sample size. Robust significance: * p&lt;0.10, ** p&lt;0.05, *** p&lt;0.01. Blank cells indicate exclusion.</p>
+</body></html>

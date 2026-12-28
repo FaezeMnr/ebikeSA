@@ -1,0 +1,9 @@
+quantity,value
+Data 1 observations,1181.0
+Data 2 observations,1181.0
+Estimated log scale,3.3105387828037116e-07
+Estimated Data 2 scale,1.0000003310539332
+Difference from 1,3.3105393315580045e-07
+Robust p-value for log scale = 0,0.9999990479711891
+Approximate scale CI lower,0.5805341921185128
+Approximate scale CI upper,1.7225525656959604
