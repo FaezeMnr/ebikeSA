@@ -1,12 +1,3 @@
-"""
-Extract transportation modes mentioned in CPSRMS incident narratives.
-
-Counts distinct traveler/vehicle types involved in the incident event.
-The victim's primary mode is identified first (bike, moped, scooter, etc.);
-generic words like "bike lane" or "rear of the bike" do not add a second
-bike when the victim was on a moped. Post-incident transport is not counted.
-"""
-
 from __future__ import annotations
 
 import re
