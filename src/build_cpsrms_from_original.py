@@ -1,17 +1,4 @@
-"""
-Build a filtered CPSRMS CSV from the original Excel extract.
 
-Inclusion:
-  - Incident year >= 2017 (from IR_IncidentDate)
-  - Narrative or PP_ProductDescription mentions bike / e-bike / bicycle
-  - Severity is not Unspecified, Level of care not known, or No Incident, No Injury
-    (Incident, No Injury cases are kept)
-  - Excludes is_moped_scooter = 1 (stand-alone scooters / Revel, etc.)
-  - Excludes complaint-only narratives with no actual incident event
-  - Excludes duplicate reports of the same incident (see DUPLICATE_REPORT_DROPS)
-  - Excludes linked parent/child duplicates after merging fields (see parent-child decisions)
-  - Excludes specific non-incident reports (see EXCLUDED_INCIDENT_REPORT_NUMBERS)
-"""
 
 from __future__ import annotations
 
