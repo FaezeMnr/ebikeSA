@@ -1,5 +1,3 @@
-"""NEISS product code labels for harmonized product descriptions."""
-
 from __future__ import annotations
 
 import pandas as pd
