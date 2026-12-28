@@ -1,4 +1,4 @@
-# Bicycle and E-Bike Injury Severity Modeling
+# E-Bike Injury Severity Modeling
 
 This project investigates factors associated with injury severity using data from the National Electronic Injury Surveillance System (NEISS) and the Consumer Product Safety Risk Management System (CPSRMS).
 
