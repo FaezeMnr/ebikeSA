@@ -1,9 +1,3 @@
-"""
-Classify CPSRMS incident narratives into contributing-factor flags.
-
-Each narrative is evaluated independently. Flags are not mutually exclusive.
-"""
-
 from __future__ import annotations
 
 import re
