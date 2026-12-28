@@ -52,7 +52,3 @@ python -m pip install -r requirements.txt
 
 - [Data requirements](Data/README.md)
 - [Model comparison table](final_models/manuscript_tables/four_model_comparison_table.tex)
-
-## Data Availability
-
-Private source workbooks, curated incident-level datasets, and generated analysis outputs are not tracked in this repository.
