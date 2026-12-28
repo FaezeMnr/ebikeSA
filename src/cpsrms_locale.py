@@ -1,10 +1,3 @@
-"""
-Incident locale: structured CPSRMS field vs narrative-derived indicators.
-
-Database source: ir_localename (CPSC incident report locale).
-Narrative source: regex cues in ir_incidentnarrative (LLM/rule-based extraction).
-"""
-
 from __future__ import annotations
 
 import re
