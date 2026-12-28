@@ -1,13 +1,3 @@
-"""
-Build a filtered NEISS CSV from the original Excel extract with CPSRMS-aligned columns.
-
-Inclusion:
-  - Incident year >= 2017 (from dt_trmt)
-  - Bike / e-bike mentioned in narrative
-  - Excludes stand-alone scooter / moped cases (is_moped_scooter = 1)
-  - Excludes unknown NEISS disposition code 9
-"""
-
 from __future__ import annotations
 
 from pathlib import Path
