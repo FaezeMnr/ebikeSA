@@ -1,11 +1,3 @@
-"""
-Infer road surface condition (dry / wet / snow / ice) from historical weather.
-
-Uses Open-Meteo archive data at the incident location and date. Because CPSRMS
-incident timestamps are date-only, classifications are daily proxies, not
-hourly pavement observations.
-"""
-
 from __future__ import annotations
 
 import json
