@@ -1,15 +1,3 @@
-"""Resolve rider gender for modeling.
-
-The two source systems use opposite numeric codes:
-
-* CPSRMS ``pv_genderid``: 1 = female, 2 = male.
-* NEISS ``sex``: 1 = male, 2 = female.
-
-Unknown values remain missing.  When a source value is unavailable, gender may
-be inferred from ``iv_allvictims`` or the incident narrative using the coding
-of the requested source.
-"""
-
 from __future__ import annotations
 
 import re
