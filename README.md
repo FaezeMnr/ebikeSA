@@ -47,8 +47,3 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
-
-## Documentation
-
-- [Data requirements](Data/README.md)
-- [Model comparison table](final_models/manuscript_tables/four_model_comparison_table.tex)
