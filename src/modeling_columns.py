@@ -1,5 +1,3 @@
-"""Shared modeling columns and export helpers for CPSRMS and NEISS."""
-
 from __future__ import annotations
 
 from pathlib import Path
