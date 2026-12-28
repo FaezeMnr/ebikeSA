@@ -1,13 +1,3 @@
-"""
-Assign rural / urban classification for CPSRMS incidents using U.S. Census geography.
-
-Uses the Census Bureau geocoder (street address when available, otherwise city/state
-via Nominatim coordinates). An incident is **urban** if it falls inside a Census
-"Urban Area"; otherwise **rural**.
-
-Results are cached in Data/cpsrms_rural_urban_cache.csv so rebuilds stay fast.
-"""
-
 from __future__ import annotations
 
 import json
